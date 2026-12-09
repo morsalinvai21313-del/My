@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DroidForge</string>
+    <string name="app_subtitle">Java &amp; XML Android Studio</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">DroidForge Studio</string>
+    <string name="dashboard_tagline">Build, design, compile &amp; sign real APKs on device</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_open_project">Open Project</string>
+    <string name="action_import_project">Import ZIP</string>
+    <string name="action_export_project">Export ZIP</string>
+    <string name="action_build_apk">Build APK</string>
+    <string name="action_xml_designer">XML Designer</string>
+    <string name="action_java_editor">Java Editor</string>
+    <string name="action_resource_manager">Resources</string>
+    <string name="action_manifest_editor">Manifest</string>
+    <string name="action_apk_manager">APK Manager</string>
+    <string name="action_project_settings">Project Config</string>
+    <string name="action_ide_settings">IDE Settings</string>
+    <string name="section_recent_projects">Recent Projects</string>
+    <string name="section_quick_tools">Studio Tools</string>
+    <string name="section_workspace_stats">Workspace Statistics</string>
+    <string name="empty_projects_title">No Android Projects Yet</string>
+    <string name="empty_projects_desc">Create a new Java + XML Android project from a template or import an existing ZIP archive.</string>
+
+    <!-- IDE Workspace -->
+    <string name="tab_code">Code</string>
+    <string name="tab_split">Split</string>
+    <string name="tab_design">Design</string>
+    <string name="tab_visual">Visual</string>
+    <string name="tab_raw_xml">Raw XML</string>
+    <string name="panel_build">Build Output</string>
+    <string name="panel_problems">Problems</string>
+    <string name="panel_logcat">Logcat</string>
+    <string name="panel_terminal">Terminal</string>
+    <string name="action_build_debug">Build Debug APK</string>
+    <string name="action_build_release">Build Release APK</string>
+    <string name="action_rebuild">Rebuild Project</string>
+    <string name="action_clean">Clean Project</string>
+    <string name="action_cancel_build">Cancel</string>
+    <string name="action_retry_build">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_all">Save All</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_find_replace">Find &amp; Replace</string>
+    <string name="action_goto_line">Go to Line</string>
+    <string name="action_goto_definition">Go to Definition</string>
+    <string name="action_format_code">Format Code</string>
+    <string name="action_search_project">Search in Project</string>
+    <string name="action_new_file">New File</string>
+
+    <!-- Project Operations -->
+    <string name="project_rename">Rename Project</string>
+    <string name="project_duplicate">Duplicate Project</string>
+    <string name="project_delete">Delete Project</string>
+    <string name="project_export">Export Project ZIP</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_navigation_drawer">Toggle project explorer</string>
+    <string name="cd_build_apk">Compile and build APK</string>
+    <string name="cd_close_tab">Close file tab</string>
+    <string name="cd_hero_banner">DroidForge developer studio banner</string>
+    <string name="cd_project_template_icon">Project template icon</string>
+    <string name="cd_folder_up">Go to parent folder</string>
+    <string name="action_replace_resource">Replace</string>
+</resources>

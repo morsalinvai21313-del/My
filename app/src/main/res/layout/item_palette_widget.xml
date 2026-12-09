@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/DroidForge.Card"
+    android:layout_width="wrap_content"
+    android:layout_height="34dp"
+    android:layout_gravity="center_vertical"
+    android:layout_marginEnd="6dp">
+
+    <TextView
+        android:id="@+id/tvPaletteName"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/ide_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+</com.google.android.material.card.MaterialCardView>

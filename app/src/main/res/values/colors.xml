@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ide_bg_canvas">#F4F6FA</color>
+    <color name="ide_surface">#FFFFFF</color>
+    <color name="ide_surface_elevated">#EDF2F7</color>
+    <color name="ide_surface_variant">#E2E8F0</color>
+    <color name="ide_border">#CBD5E1</color>
+    <color name="ide_outline">#CBD5E1</color>
+
+    <color name="ide_primary">#0284C7</color>
+    <color name="ide_on_primary">#FFFFFF</color>
+    <color name="ide_primary_container">#E0F2FE</color>
+    <color name="ide_on_primary_container">#0C4A6E</color>
+
+    <color name="ide_secondary">#059669</color>
+    <color name="ide_on_secondary">#FFFFFF</color>
+    <color name="ide_secondary_container">#D1FAE5</color>
+
+    <color name="ide_tertiary">#7C3AED</color>
+
+    <color name="ide_text_primary">#0F172A</color>
+    <color name="ide_text_secondary">#475569</color>
+    <color name="ide_text_muted">#94A3B8</color>
+
+    <color name="ide_error">#DC2626</color>
+    <color name="ide_warning">#D97706</color>
+    <color name="ide_success">#059669</color>
+    <color name="ide_info">#2563EB</color>
+
+    <color name="editor_gutter_bg">#F8FAFC</color>
+    <color name="editor_current_line">#EFF6FF</color>
+    <color name="designer_grid_line">#CBD5E1</color>
+    <color name="designer_canvas_bg">#FFFFFF</color>
+</resources>

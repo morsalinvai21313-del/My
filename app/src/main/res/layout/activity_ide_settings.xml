@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/settingsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ide_bg_canvas"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarSettings"
+        style="@style/DroidForge.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/toolbar_height"
+        app:navigationIcon="@drawable/ic_back"
+        app:title="@string/action_ide_settings" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="@dimen/spacing_lg">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Appearance Theme"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+            <Spinner
+                android:id="@+id/spSettingsTheme"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Syntax Color Theme"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+            <Spinner
+                android:id="@+id/spSettingsSyntax"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+            <Button
+                android:id="@+id/btnCustomizeSyntaxColors"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Customize Syntax Colors" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Editor Font Family"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+            <Spinner
+                android:id="@+id/spSettingsFontFamily"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tvSettingsFontSize"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Editor Font Size: 13 sp"
+                android:textColor="@color/ide_text_primary" />
+            <com.google.android.material.slider.Slider
+                android:id="@+id/sliderFontSize"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stepSize="1"
+                android:valueFrom="10"
+                android:valueTo="24" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swAutoSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Auto Save Files" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swLineNumbers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Show Line Numbers Gutter" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swAutoBrackets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Auto Close Brackets &amp; XML Tags" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swWordWrap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Word Wrap" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/swVerboseLogs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Verbose Compiler Build Logs" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Java Compiler Target"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+            <Spinner
+                android:id="@+id/spSettingsJavaTarget"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Language"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+            <Spinner
+                android:id="@+id/spSettingsLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:id="@+id/tvStoragePath"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:textColor="@color/ide_text_secondary"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnBackupWorkspace"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:text="Backup ZIP" />
+
+                <Button
+                    android:id="@+id/btnRestoreWorkspace"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Restore ZIP" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSaveSettings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_target_min"
+                android:text="Save Settings" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

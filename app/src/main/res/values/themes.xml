@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DroidForge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ide_primary</item>
+        <item name="colorOnPrimary">@color/ide_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ide_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ide_on_primary_container</item>
+        <item name="colorSecondary">@color/ide_secondary</item>
+        <item name="colorOnSecondary">@color/ide_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/ide_secondary_container</item>
+        <item name="colorTertiary">@color/ide_tertiary</item>
+        <item name="android:colorBackground">@color/ide_bg_canvas</item>
+        <item name="colorSurface">@color/ide_surface</item>
+        <item name="colorSurfaceContainer">@color/ide_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/ide_surface_elevated</item>
+        <item name="colorSurfaceVariant">@color/ide_surface_variant</item>
+        <item name="colorOnSurface">@color/ide_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/ide_text_secondary</item>
+        <item name="colorOutline">@color/ide_border</item>
+        <item name="colorError">@color/ide_error</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="materialAlertDialogTheme">@style/DroidForge.AlertDialog</item>
+        <item name="alertDialogTheme">@style/DroidForge.AlertDialog</item>
+    </style>
+
+    <style name="DroidForge" />
+
+    <style name="DroidForge.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/ide_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/ide_surface</item>
+        <item name="colorOnSurface">@color/ide_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/ide_text_secondary</item>
+        <item name="colorPrimary">@color/ide_primary</item>
+    </style>
+
+    <style name="DroidForge.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/ide_surface</item>
+        <item name="titleTextColor">@color/ide_text_primary</item>
+        <item name="subtitleTextColor">@color/ide_text_secondary</item>
+    </style>
+
+    <style name="DroidForge.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/ide_surface</item>
+        <item name="strokeColor">@color/ide_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+
+    <style name="DroidForge.ToolCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/ide_surface</item>
+        <item name="strokeColor">@color/ide_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="rippleColor">@color/ide_primary_container</item>
+    </style>
+
+    <style name="DroidForge.CodeText">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/ide_text_primary</item>
+    </style>
+</resources>

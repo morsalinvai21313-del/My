@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_build_debug"
+        android:icon="@drawable/ic_build_run"
+        android:title="@string/action_build_debug"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_save"
+        android:icon="@drawable/ic_save"
+        android:title="@string/action_save_all"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_undo"
+        android:icon="@drawable/ic_undo"
+        android:title="@string/action_undo"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_redo"
+        android:icon="@drawable/ic_redo"
+        android:title="@string/action_redo"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_build_release"
+        android:title="@string/action_build_release"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_rebuild"
+        android:title="@string/action_rebuild"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_clean"
+        android:title="@string/action_clean"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_goto_definition"
+        android:title="@string/action_goto_definition"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_fold_block"
+        android:title="Fold / Unfold Block"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_find_replace"
+        android:title="@string/action_find_replace"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_goto_line"
+        android:title="@string/action_goto_line"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_format"
+        android:title="@string/action_format_code"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_outline"
+        android:title="Code Outline &amp; Blocks"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_search_project"
+        android:title="@string/action_search_project"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_resources"
+        android:title="@string/action_resource_manager"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_manifest"
+        android:title="@string/action_manifest_editor"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_apk_manager"
+        android:title="@string/action_apk_manager"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_project_config"
+        android:title="@string/action_project_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_ide_settings"
+        android:title="@string/action_ide_settings"
+        app:showAsAction="never" />
+
+</menu>

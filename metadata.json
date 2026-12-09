@@ -1,0 +1,6 @@
+{
+  "name": "DroidForge",
+  "description": "Native Java and XML Android IDE, visual layout designer, resource manager, and on-device APK builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
